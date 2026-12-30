@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subham Kumar, Site Reliability / DevOps Engineer</title>
+<meta name="description" content="Site Reliability / DevOps Engineer in Mumbai with five years of experience running AWS platforms for high-traffic production workloads.">
+<meta property="og:title" content="Subham Kumar, Site Reliability / DevOps Engineer">
+<meta property="og:description" content="Site Reliability / DevOps Engineer in Mumbai with five years of experience running AWS platforms for high-traffic production workloads.">
+<!-- After hosting, make this a full URL so link previews show the photo -->
+<meta property="og:image" content="assets/subham.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="bar-inner">
+    <button type="button" class="brand" data-page="home">Subham Kumar</button>
+    <nav aria-label="Main">
+      <button type="button" data-page="home" aria-current="page">Main page</button>
+      <button type="button" data-page="projects">Projects I’m working on</button>
+      <details class="menu">
+        <summary>Other things I do</summary>
+        <div class="menu-list">
+          <a href="https://www.instagram.com/toallthefilms/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@SmackonCrack" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Main page -->
+<div class="page" id="home">
+<section class="intro">
+  <img src="assets/subham.jpg" width="1100" height="1100" alt="Subham Kumar">
+  <h1 tabindex="-1">Subham Kumar</h1>
+  <p class="role">Site Reliability / DevOps Engineer, Mumbai</p>
+  <p class="summary">I keep high-traffic production systems on AWS reliable. For five years I have worked on incident response, observability, capacity planning and the automation that makes releases and upgrades safe.</p>
+  <div class="actions">
+    <details class="menu email-menu">
+      <summary class="button">Email me</summary>
+      <div class="menu-list">
+        <button type="button" data-copy="kumarsh2311@gmail.com">Copy email address</button>
+        <a href="mailto:kumarsh2311@gmail.com">Open in email app</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kumarsh2311@gmail.com" target="_blank" rel="noopener">Open in Gmail</a>
+      </div>
+    </details>
+    <a class="button quiet" href="https://www.linkedin.com/in/subham-kumar-089989148/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+<div class="browse" id="browse">
+  <nav class="sections" aria-label="Sections">
+    <button type="button" data-section="experience">Experience</button>
+    <button type="button" data-section="skills">Skills</button>
+    <button type="button" data-section="certifications">Certifications and awards</button>
+    <button type="button" data-section="education">Education</button>
+  </nav>
+  <div class="content">
+    <section id="experience" aria-labelledby="experience-title" tabindex="-1">
+  <h2 id="experience-title">Experience</h2>
+  <article class="job">
+    <header>
+      <h3>ConnectWise</h3>
+      <p>Site Reliability Engineer 2</p>
+      <p>March 2025 to now</p>
+    </header>
+    <p class="lead">I keep the logging platform behind production dependable: more than 15 ELK clusters on ECS, the largest taking in up to 5 TB a day and staying stable under peak load.</p>
+    <ul>
+      <li><strong>Incident response.</strong> On the on-call rotation for production and staging across AWS, ECS and ELK. I restore service quickly, then lead root cause analyses that end in permanent fixes.</li>
+      <li><strong>Runbooks and handovers.</strong> I maintain the runbooks and post-incident documentation that keep on-call handovers consistent.</li>
+      <li><strong>Pipeline reliability.</strong> Eliminated data loss and cut ingestion lag by 99% by tuning Kinesis shards and consumers, Logstash pipelines, and Elasticsearch sharding, heap and index lifecycles.</li>
+      <li><strong>Capacity planning.</strong> I use live traffic and consumer lag trends to right-size and scale infrastructure ahead of peak load.</li>
+      <li><strong>Zero-downtime change.</strong> Patching and cluster upgrades run without downtime, automated through GitLab and CloudFormation.</li>
+      <li><strong>Safer releases.</strong> I own GitLab and Jenkins pipelines, and automate recurring fixes in Python and Bash to reduce failed deployments and recovery time.</li>
+      <li><strong>Consistent, secure environments.</strong> Staging and production are defined in CloudFormation to prevent drift, with least-privilege IAM, security groups and TLS.</li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <header>
+      <h3>Tata Consultancy Services</h3>
+      <p>Site Reliability Engineer</p>
+      <p>June 2021 to February 2025</p>
+    </header>
+    <p class="lead">I resolved complex production incidents across the web, application, database and infrastructure layers, and followed them through to root cause and permanent fix.</p>
+    <ul>
+      <li><strong>Observability from scratch.</strong> Built an ELK monitoring and logging platform covering Apache and NGINX, slow database queries, WAF and load balancer logs, with Debezium for change data capture.</li>
+      <li><strong>Scaling for peak events.</strong> Planned and ran cost-effective scaling for multiple high-traffic events, keeping applications stable under peak load.</li>
+      <li><strong>Cost and availability.</strong> Reduced AWS costs by 40% through right-sizing and scaling while sustaining availability.</li>
+      <li><strong>Performance.</strong> Improved response times by tuning MySQL queries, web pages and the Wildfly service.</li>
+      <li><strong>Storage migration.</strong> Re-architected the file system from AWS EFS to Amazon FSx for NetApp ONTAP for better performance and throughput.</li>
+      <li><strong>Automation.</strong> Wrote Python and Shell tools to manage and maintain multiple data centre environments.</li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <header>
+      <h3>HighRadius</h3>
+      <p>Full Stack Developer Intern</p>
+      <p>May to July 2020</p>
+    </header>
+    <p class="lead">I built a B2B fintech web application with React, Node.js, Python and Google Dialogflow.</p>
+  </article>
+</section>
+
+    <section id="skills" aria-labelledby="skills-title" tabindex="-1">
+  <h2 id="skills-title">Skills</h2>
+  <dl>
+    <div><dt>Observability</dt><dd>ELK and OpenSearch, Dynatrace, Grafana, CloudWatch, Fluent Bit, Filebeat</dd></div>
+    <div><dt>Cloud</dt><dd>AWS: ECS, EC2, S3, VPC, IAM, ELB, Lambda, EFS, FSx, SSM</dd></div>
+    <div><dt>Infrastructure as code</dt><dd>CloudFormation, Terraform</dd></div>
+    <div><dt>CI/CD</dt><dd>GitLab, Jenkins</dd></div>
+    <div><dt>Automation</dt><dd>Python, Bash</dd></div>
+    <div><dt>Containers</dt><dd>Docker, Amazon ECS, Kubernetes</dd></div>
+    <div><dt>Networking</dt><dd>DNS, Route 53, load balancing, CloudFront, ACM</dd></div>
+    <div><dt>Systems</dt><dd>RHEL, Ubuntu, Windows Server, Apache HTTP Server, patching, high availability, ONTAP storage</dd></div>
+    <div><dt>Databases</dt><dd>MySQL performance tuning, MSSQL, Cassandra</dd></div>
+  </dl>
+</section>
+
+    <section id="certifications" aria-labelledby="certifications-title" tabindex="-1">
+  <h2 id="certifications-title">Certifications and awards</h2>
+  <div class="panel">
+  <ul>
+    <li>AWS Certified Solutions Architect, Associate</li>
+    <li>AWS Certified Developer, Associate</li>
+    <li>AWS Certified Cloud Practitioner</li>
+    <li>Best Performance Improvement Award, TCS iON</li>
+    <li>Progression Champion Award for FY 2024, TCS iON</li>
+  </ul>
+  </div>
+</section>
+
+    <section id="education" aria-labelledby="education-title" tabindex="-1">
+  <h2 id="education-title">Education</h2>
+  <div class="panel">
+  <p><strong>Kalinga Institute of Industrial Technology, Odisha</strong></p>
+  <p>B.Tech in Information Technology, 2017 to 2021</p>
+  <p>GPA 8.01</p>
+  </div>
+</section>
+  </div>
+</div>
+</div>
+
+<!-- Projects -->
+<div class="page" id="projects">
+<div class="page-head">
+  <h1 tabindex="-1">Projects I’m working on</h1>
+</div>
+
+<div class="projects">
+  <!-- To add a project, copy this whole <article> block, paste it below and change the text -->
+  <article class="project">
+    <img src="assets/film-museum.jpg" width="1211" height="681" alt="Pixel-art museum lobby with a popcorn cart, film props in glass cases, a projector and two swans">
+    <div class="project-text">
+      <h2>The Little Film Museum</h2>
+      <p>A pixel-art film museum you can walk around in the browser. The lobby is playable now, with three doors that sort films by mood: warm, cold and fuzzy.</p>
+      <p class="built">Built with JavaScript, Canvas and Vite. Deployed to GitHub Pages with GitHub Actions.</p>
+      <p class="actions">
+        <a class="button" href="https://smackle.github.io/mood-film-museum/" target="_blank" rel="noopener">Visit the museum</a>
+        <a class="button quiet" href="https://github.com/smackle/mood-film-museum" target="_blank" rel="noopener">View the code</a>
+      </p>
+    </div>
+  </article>
+</div>
+</div>
+
+</main>
+
+<footer class="contact" id="contact">
+  <h2>Contact</h2>
+  <p><a href="mailto:kumarsh2311@gmail.com">kumarsh2311@gmail.com</a></p>
+  <p><a href="https://www.linkedin.com/in/subham-kumar-089989148/" target="_blank" rel="noopener">LinkedIn</a></p>
+  <p class="copyright">© 2026 Subham Kumar</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
